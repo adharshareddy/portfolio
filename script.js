@@ -18,10 +18,7 @@ const typedEl = document.getElementById('typed-text');
 
 const roles = [
   'AI/ML Student',
-  'Web Developer',
   'Python Developer',
-  'frontend developer',
-  'Dashboard Builder',
   'Open to Internships'
 ];
 
@@ -146,11 +143,6 @@ document.querySelectorAll(interactives).forEach(el => {
   el.addEventListener('mouseenter', () => ring.classList.add('hover'));
   el.addEventListener('mouseleave', () => ring.classList.remove('hover'));
 });
-
-// Hide default cursor on desktop only
-if (!('ontouchstart' in window)) {
-  document.documentElement.style.cursor = 'none';
-}
 
 
 /* ============================================================
